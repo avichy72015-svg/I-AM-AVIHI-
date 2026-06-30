@@ -1,1 +1,1 @@
-https://github.com/avichy72015-svg/I-AM-AVIHI-/settings/access
+https://avichy72015-svg.github.io/I-AM-AVIHI-/
